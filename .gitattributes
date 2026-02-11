@@ -1,0 +1,7 @@
+**/[Aa]ssets/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+**/[Aa]ssets/**/*.png filter=lfs diff=lfs merge=lfs -text
+**/[Aa]ssets/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+**/[Aa]ssets/**/*.psd filter=lfs diff=lfs merge=lfs -text
+**/[Aa]ssets/**/*.wav filter=lfs diff=lfs merge=lfs -text
+**/[Aa]ssets/**/*.mp3 filter=lfs diff=lfs merge=lfs -text
+**/[Aa]ssets/**/*.pdf filter=lfs diff=lfs merge=lfs -text
